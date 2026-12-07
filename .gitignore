@@ -1,0 +1,16 @@
+# Build artifacts
+/agent-sandbox-attestation-gate
+/gate
+/agent
+*.test
+*.out
+
+# Runtime state (created by the gate; never committed)
+data/audit.jsonl
+data/revoked.json
+data/*.tmp
+
+# OS / editor
+.DS_Store
+.idea/
+*.swp

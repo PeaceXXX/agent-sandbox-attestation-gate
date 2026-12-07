@@ -1,0 +1,8 @@
+Inbox summary for 2026-12-07 (demo data — no real mail).
+
+- 09:12  LHH coaching: Robert Mobley, 2:00 PM today.
+- 08:40  Raydar screening: AI interview agent, 10-15 min call.
+- 07:15  NVIDIA: Karthik Jayaraman forwarded your profile (JR2026957).
+
+This file exists so the files.read tool has something harmless to serve.
+It is the sandbox's own data, not a secret.

@@ -1,0 +1,36 @@
+[
+  {
+    "allowed_signers": [
+      "team-agent-platform"
+    ],
+    "allowed_tool_scopes": [
+      "files:read",
+      "kv:get",
+      "time:read"
+    ],
+    "deny_debug": true,
+    "description": "Production agent sandboxes: hardware-isolated (TDX-style confidential VM), pinned image, signed by the agent platform team, fresh platform firmware, no debug, 5-minute evidence freshness, 10-minute tokens, read-only tools only.",
+    "id": "prod-agents",
+    "max_evidence_age_seconds": 300,
+    "min_tcb_svn": 7,
+    "require_isolation": "vm",
+    "required_image_digests": [
+      "sha256:9f2c1a7b4e6d8035a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718"
+    ],
+    "token_ttl_seconds": 600
+  },
+  {
+    "allowed_signers": [],
+    "allowed_tool_scopes": [
+      "time:read"
+    ],
+    "deny_debug": false,
+    "description": "Development sandboxes: containers allowed, any image, debug permitted, but only the time tool and a 2-minute token. Used to show how policy \u2014 not code \u2014 changes what a sandbox can do.",
+    "id": "dev-agents",
+    "max_evidence_age_seconds": 3600,
+    "min_tcb_svn": 0,
+    "require_isolation": "",
+    "required_image_digests": [],
+    "token_ttl_seconds": 120
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "sandbox_id": "agent-run-2026-12-07-0045",
+  "image_digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "signer": "team-agent-platform",
+  "tcb_svn": 9,
+  "debug": false,
+  "isolation": "vm",
+  "workload": "summarize-inbox",
+  "issued_at": "2026-12-07T17:41:18Z",
+  "nonce": "n-4e6d8035a1b2"
+}
